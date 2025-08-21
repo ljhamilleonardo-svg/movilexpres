@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contacto - MóvilExpress</title>
+  <link rel="stylesheet" href="css/estilos.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="header">
+    <div class="logo">
+      <h1>MóvilExpress</h1>
+      <p>Celulares • Accesorios • Reparaciones</p>
+    </div>
+    <nav class="nav">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="productos.html">Productos</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="main">
+    <section class="contact">
+      <h2>¿Necesitas ayuda?</h2>
+      <p>Escríbenos para una cotización, reparación o asesoría personalizada.</p>
+
+      <form class="contact-form">
+        <label for="nombre">Nombre:</label>
+        <input type="text" id="nombre" name="nombre" required>
+
+        <label for="telefono">Teléfono:</label>
+        <input type="tel" id="telefono" name="telefono">
+
+        <label for="servicio">Servicio:</label>
+        <select id="servicio" name="servicio">
+          <option value="venta">Compra de celular</option>
+          <option value="reparacion">Reparación</option>
+          <option value="accesorio">Compra de accesorio</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="mensaje">Mensaje:</label>
+        <textarea id="mensaje" name="mensaje" rows="5" placeholder="¿Qué necesitas?"></textarea>
+
+        <button type="submit" class="btn">Enviar Solicitud</button>
+      </form>
+
+      <div class="info">
+        <h3>📍 Dirección</h3>
+        <p>Por el momento en mi casa</p>
+        <h3>📞 Teléfono / WhatsApp</h3>
+        <p>(+591) 71718860</p>
+        <h3>🕒 Horario</h3>
+        <p>Lunes a Sábado: 10:00 AM - 8:00 PM<br>Domingo: 11:00 AM - 6:00 PM</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 MóvilExpress - Todo con exito</p>
+  </footer>
+</body>
+</html>
